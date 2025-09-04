@@ -25,4 +25,4 @@ INSERT INTO produtos (nome, preco, estoque) VALUES
 INSERT INTO pedidos (produto_id, quantidade, data_pedido) VALUES
 (1, 2, '2025-09-01'),
 (2, 1, '2025-09-02'),
-(3, 3, '2025-09-03');
+(3, 3, '2025-09-03');git push -u origin main
